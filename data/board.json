@@ -1,0 +1,17 @@
+{
+  "ram": 128,
+  "flash": 128,
+  "page": 16,
+  "regs": {
+    "cs": 0,
+    "busy": 0,
+    "address": 0,
+    "frame": 8,
+    "row": 0,
+    "range": 1
+  },
+  "clear": [],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}
