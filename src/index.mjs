@@ -1,0 +1,11 @@
+// Public library surface for the simulated master controller.
+export * from './config.mjs'
+export * from './crc.mjs'
+export * from './codec.mjs'
+export * from './protocol.mjs'
+export * from './bus.mjs'
+export * from './screen.mjs'
+export * from './records.mjs'
+export * from './master.mjs'
+export * from './operator.mjs'
+export { parseArgs, main, REPO_ROOT, DEFAULT_DATA } from './cli.mjs'

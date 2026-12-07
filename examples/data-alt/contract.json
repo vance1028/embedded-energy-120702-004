@@ -1,0 +1,24 @@
+{
+  "bus": {
+    "windowBytes": 24,
+    "frameBytes": 16,
+    "pageBytes": 16,
+    "busyTicks": 2
+  },
+  "screen": {
+    "rows": 2,
+    "rowBytes": 8,
+    "partial": true
+  },
+  "buffer": {
+    "slots": 2,
+    "pageCount": 2
+  },
+  "record": {
+    "missingPagesAllowed": 0
+  },
+  "display": {
+    "minRows": 1,
+    "targetFrame": 2
+  }
+}

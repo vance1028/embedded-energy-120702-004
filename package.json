@@ -8,6 +8,10 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "master": "node bench/master.mjs",
+    "run": "node bench/master.mjs run",
+    "operator": "node bench/master.mjs operator",
+    "compare": "node bench/master.mjs compare",
     "test": "node --test"
   }
 }

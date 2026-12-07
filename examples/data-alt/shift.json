@@ -1,0 +1,93 @@
+{
+  "events": [
+    {
+      "at": 1,
+      "device": "screen",
+      "fields": {
+        "frame": 1,
+        "row": 1
+      }
+    },
+    {
+      "at": 2,
+      "device": "dma",
+      "fields": {
+        "slot": 0,
+        "sample": 7,
+        "pages": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "at": 5,
+      "device": "spi",
+      "fields": {
+        "chip": 1,
+        "bytes": 16,
+        "busy": 1
+      }
+    },
+    {
+      "at": 7,
+      "device": "flash",
+      "fields": {
+        "page": 1,
+        "busy": 0
+      }
+    },
+    {
+      "at": 9,
+      "device": "screen",
+      "fields": {
+        "requested": 2,
+        "actual": 1
+      }
+    },
+    {
+      "at": 11,
+      "device": "spi",
+      "fields": {
+        "chip": 2,
+        "bytes": 8,
+        "row": 0
+      }
+    },
+    {
+      "at": 14,
+      "device": "power",
+      "fields": {
+        "state": 0
+      }
+    },
+    {
+      "at": 16,
+      "device": "flash",
+      "fields": {
+        "page": 2,
+        "written": 5
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "record",
+      "at": 3,
+      "sample": 7,
+      "minimumPages": 2
+    },
+    {
+      "id": "display",
+      "at": 8,
+      "frame": 2,
+      "minimumRows": 1
+    },
+    {
+      "id": "take",
+      "at": 12,
+      "sample": 7,
+      "includeVisibleFrame": true
+    }
+  ]
+}
